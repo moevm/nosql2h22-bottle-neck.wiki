@@ -50,4 +50,4 @@ _Альтернативный сценарий_:
 - Нажать на строку с маршрутом в таблице — на карте останется только выбранный маршрут. 
 
 ## Макет
-![Макет](https://github.com/moevm/nosql2h22-bottle-neck/blob/use_case/%D0%BC%D0%B0%D0%BA%D0%B5%D1%82.png)
+![Макет](https://github.com/moevm/nosql2h22-bottle-neck/blob/main/wiki/images/layout.png)
