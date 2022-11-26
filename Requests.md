@@ -6,6 +6,11 @@
 * Принимает один аргумент `session_id: str` -- id пользователя
 * Возвращает `flask.Response` (обычно делается через `flask.make_response()`)
 
+Как преобразовывать точки из реальных координат в точку на картинке:
+* Получить параметры: `min_x, min_y, x_coeff, y_coeff = get_scale_parameters(users_db, session_id)`
+* Точка имеет формат `(x, y)`. Преобразование следующие: `((x - min_x) * x_coeff, (y - min_y) * y_coeff)`
+* Обратное преобразование: `(x / x_coeff + min_x, y / y_coeff + min_y)`
+
 ### Запросы
 
 1. GET \map_image
