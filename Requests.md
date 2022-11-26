@@ -137,3 +137,30 @@ db.routes.deleteMany({
     "user": session_id
 })
 ```
+5. Обновление времени документов:
+```
+db.routes.updateMany(
+    {
+        "user": session_id
+    },
+    {
+        "date": datetime.utcnow()
+    }
+)
+db.roads.updateMany(
+    {
+        "user": session_id
+    },
+    {
+        "date": datetime.utcnow()
+    }
+)
+db.roads.updateOne(
+    {
+        "_id": session_id
+    },
+    {
+        "date": datetime.utcnow()
+    }
+)
+```
